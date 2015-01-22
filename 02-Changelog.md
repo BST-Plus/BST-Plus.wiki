@@ -5,7 +5,8 @@
 * BST theme created.
 
 ### Ver 1.2 (04 Oct 2013)
- 
+* Minor improvements, typo fixes, etc.
+
 ### Ver 1.5 (02 Jul 2014)
 * Updated to Bootstrap 3.2.0.
 * Added WooCommerce support.
@@ -14,7 +15,7 @@
 * Added full-width page template.
 
 ### Ver 1.7 (9 Oct 2014)
-* Added Meganav - responsive navbar mega-menu.
+* Added Meganav - a responsive navbar mega-menu (helpful for WooCommerce shops).
 
 ### Ver 1.8
 Updated to Bootstrap 3.3.1.
@@ -24,20 +25,20 @@ Improved CSS and JS "Bootstrap overwrites" for WooCommerce pages.
 
 -----
 
-##Project split into two
+##Project is split into two
 
 ### Ver 2.0 (20 Nov 2014)
 * **BST** - restored to a _simple_ WordPress/Bootstrap starter theme.
 * **BST-Plus** - hovernav, meganav, WooCommerce support, and more.
 The projects will go forward sharing the same base (= BST).
 
-### Ver 2.1
+### Ver 2.1 (17 Dec 2014)
 * Improved navbar by adding in another menu position (so now left and right).
 
-### Ver 2.2
-*
+### Ver 2.2 (29 Dec 2014)
+* Improved pagination for blog index and category pages.
 
-### Ver 2.3
+### Ver 2.3 (03 Jan 3 2015)
 * Added support for THA action hooks (Ciaran Whelan).
 
 ### Ver 2.4 (16 January 2015)

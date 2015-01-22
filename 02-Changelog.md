@@ -1,2 +1,52 @@
-## Ver 2.4 (16 January 2014)
-Added Resources
+## BST (parent of BST-Plus)
+-----
+
+### Ver 1.0 (27 Sep 2013)
+* BST theme created.
+
+### Ver 1.2 (04 Oct 2013)
+ 
+### Ver 1.5 (02 Jul 2014)
+* Updated to Bootstrap 3.2.0.
+* Added WooCommerce support.
+
+### Ver 1.6
+* Added full-width page template.
+
+### Ver 1.7 (9 Oct 2014)
+* Added Meganav - responsive navbar mega-menu.
+
+### Ver 1.8
+Updated to Bootstrap 3.3.1.
+
+### Ver 1.9
+Improved CSS and JS "Bootstrap overwrites" for WooCommerce pages.
+
+-----
+
+##Project split into two
+
+### Ver 2.0 (20 Nov 2014)
+* **BST** - restored to a _simple_ WordPress/Bootstrap starter theme.
+* **BST-Plus** - hovernav, meganav, WooCommerce support, and more.
+The projects will go forward sharing the same base (= BST).
+
+### Ver 2.1
+* Improved navbar by adding in another menu position (so now left and right).
+
+### Ver 2.2
+*
+
+### Ver 2.3
+* Added support for THA action hooks (Ciaran Whelan).
+
+### Ver 2.4 (16 January 2015)
+* Added custom post type ("Resources").
+
+-----
+
+## BST-Plus moved to a new repository
+
+### Ver 3.0 (21 Jan 2015)
+* The BST-Plus project has been disontinued at https://github.com/SimonPadbury/bst-plus/ and moved to a new repository - [https://github.com/BST-Plus/bst-plus/](https://github.com/BST-Plus/bst-plus/).
+* Added support for _Admin Page Framework_ (Ciaran Whelan).

@@ -1,9 +1,9 @@
 As from ver. 3.2, BST-Plus now uses action hooks to add the theme header(s), sidebar(s) and footer(s) to the 
 *fallback* WordPress header, sidebar and footer. These hooks are in `functions/includes.php`.
 
-In an effort to keep the BST-Plus theme well-organized, all the template parts are in the `includes/` folder. But this means that the normal use of `get_header();`, `get_sidebar();` and `get_sidebar();` doesn't work - because these calls look for the header(s), sidebar(s) and footer(s) in the theme root folder (and failing to find them there, these calls get their WordPress fallbacks from the `wordpress/wp-content/includes` folder).
+In an effort to keep the BST-Plus theme well-organized, all the template parts are in the `includes/` folder. But this means that the normal use of `get_header();`, `get_sidebar();` and `get_sidebar();` doesn't work - because these calls look for the header(s), sidebar(s) and footer(s) in the theme root folder - and failing to find them there, these calls get their WordPress fallbacks from the `wordpress/wp-content/includes` folder.
 
-So, because BST-Plus doesn't have its header(s), sidebar(s) and footer(s) in the theme root folder, WordPress will use its fallbacks instead - and the `functions/includes.php` action hooks attach the BST-Plus parts to these. *And some accompanying jQuery* removes these defaults from the generated HTML (see js/bst-plus.js). Therefore all that will be displayed of the theme header(s), sidebar(s) and footer(s).
+Therefore, because BST-Plus doesn't have its header(s), sidebar(s) and footer(s) in the theme root folder, WordPress will use its fallbacks instead - and the `functions/includes.php` action hooks attach the BST-Plus parts to these. And then *some accompanying jQuery* removes these defaults from the generated HTML (see js/bst-plus.js). Therefore all that are displayed are the theme header(s), sidebar(s) and footer(s).
 
 (*Note:* you can't use these IDs in your theme design, because the jQuery mentioned above removes them: #page, #header, #sidebar, #footer.)
 

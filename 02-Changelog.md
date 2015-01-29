@@ -18,10 +18,10 @@
 * Added Meganav - a responsive navbar mega-menu (helpful for WooCommerce shops).
 
 #### Ver 1.8
-Updated to Bootstrap 3.3.1.
+* Updated to Bootstrap 3.3.1.
 
 #### Ver 1.9
-Improved CSS and JS "Bootstrap overwrites" for WooCommerce pages.
+* Improved CSS and JS "Bootstrap overwrites" for WooCommerce pages.
 
 -----
 
@@ -55,3 +55,6 @@ The projects will go forward sharing the same base (= BST).
 #### Ver 3.1 (26 Jan 2015)
 * Changed headers of widgets to h4 on advice, to improve SEO.
 * Added wp_link_pages(); to `includes/loops/content-single.php` and to `includes/loops/content-page.php` (forgot to add this before) - so now blog posts and pages can be split into multiples using `<!--nextpage-->` (i.e., so that now WordPress will add in the pagination links).
+
+#### Ver 3.2 (29 Jan 2015)
+* Added some action hooks here (`functions/includes.php`) to attach `includes/header.php`, `includes/sidebar.php` and `includes/footer.php` to the ancient WordPress fallback header, sidebar and footer. This means that now the _normal_ `<?php get_header(); ?>` etc. can be used in the base templates (`index.php`) etc. (The WordPress fallbacks are removed from the generated HTML by two lines of jQuery in `js/bst-plus.php`.)

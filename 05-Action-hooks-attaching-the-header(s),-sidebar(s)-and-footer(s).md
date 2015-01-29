@@ -13,7 +13,7 @@ Therefore, because BST-Plus doesn't have its header(s), sidebar(s) and footer(s)
 
 1. So that you can add your own action hooks to these calls.
 
-1. So that any plugin that also makes use of get_header() etc. will work exactly as it should (example: [https://wordpress.org/plugins/menu-icons/](https://wordpress.org/plugins/menu-icons/).
+1. So that any plugin that also makes use of `get_header()` etc. will work as it is intended (example: [https://wordpress.org/plugins/menu-icons/](https://wordpress.org/plugins/menu-icons/).
 
 1. You can create custom template parts (e.g. `includes/header-home.php`) and call them in the normal way (e.g. in `index.php`, you would have `<?php get_header('home'); ?>`).
 

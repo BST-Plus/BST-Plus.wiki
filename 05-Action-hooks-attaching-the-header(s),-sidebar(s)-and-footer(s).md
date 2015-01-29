@@ -9,7 +9,7 @@ Therefore, because BST-Plus doesn't have its header(s), sidebar(s) and footer(s)
 
 ###Why have we done this in BST-Plus?
 
-1. So that you can use the *normal* `<?php get_header(); ?>, `<?php get_sidebar(); ?> and `<?php get_footer(); ?> calls in your templates (`index.php`, etc.).
+1. So that you can use the *normal* `<?php get_header(); ?>`, `<?php get_sidebar(); ?>` and `<?php get_footer(); ?>` calls in your templates (`index.php`, etc.).
 
 1. So that you can add your own action hooks to these calls.
 

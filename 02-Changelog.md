@@ -58,3 +58,6 @@ The projects will go forward sharing the same base (= BST).
 
 #### Ver 3.2 (29 Jan 2015)
 * Added some action hooks here (`functions/includes.php`) to attach `includes/header.php`, `includes/sidebar.php` and `includes/footer.php` to the ancient WordPress fallback header, sidebar and footer. This means that now the _normal_ `<?php get_header(); ?>` etc. can be used in the base templates (`index.php`) etc. (The WordPress fallbacks are removed from the generated HTML by two lines of jQuery in `js/bst-plus.php`.)
+
+#### Ver 3.2.1 (30 Jan 2015)
+Fixed a typo in the bst-options.php which caused the APF settings to not load.

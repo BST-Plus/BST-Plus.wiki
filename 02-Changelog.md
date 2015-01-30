@@ -56,8 +56,5 @@ The projects will go forward sharing the same base (= BST).
 * Changed headers of widgets to h4 on advice, to improve SEO.
 * Added wp_link_pages(); to `includes/loops/content-single.php` and to `includes/loops/content-page.php` (forgot to add this before) - so now blog posts and pages can be split into multiples using `<!--nextpage-->` (i.e., so that now WordPress will add in the pagination links).
 
-#### Ver 3.2 (29 Jan 2015)
-* Added some action hooks here (`functions/includes.php`) to attach `includes/header.php`, `includes/sidebar.php` and `includes/footer.php` to the ancient WordPress fallback header, sidebar and footer. This means that now the _normal_ `<?php get_header(); ?>` etc. can be used in the base templates (`index.php`) etc. (The WordPress fallbacks are removed from the generated HTML by two lines of jQuery in `js/bst-plus.php`.)
-
-#### Ver 3.2.1 (30 Jan 2015)
+#### Ver 3.1.1 (30 Jan 2015)
 Fixed a typo in the bst-options.php which caused the APF settings to not load.

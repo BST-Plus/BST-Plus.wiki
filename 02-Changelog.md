@@ -57,4 +57,7 @@ The projects will go forward sharing the same base (= BST).
 * Added wp_link_pages(); to `includes/loops/content-single.php` and to `includes/loops/content-page.php` (forgot to add this before) - so now blog posts and pages can be split into multiples using `<!--nextpage-->` (i.e., so that now WordPress will add in the pagination links).
 
 #### Ver 3.1.1 (30 Jan 2015)
-Fixed a typo in the bst-options.php which caused the APF settings to not load.
+* Fixed a typo in the bst-options.php which caused the APF settings to not load.
+
+#### Ver 3.2 (5 Feb 2015)
+* Updated to Bootstrap 3.3.2 and jQuery 1.11.2

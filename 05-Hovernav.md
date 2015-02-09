@@ -2,7 +2,7 @@ The navbar has some modifications that make the dropdown menu appear on hover (i
 
 _Hovernav_ only operates for screen sizes >=768px. It doesn't operate on phones, where Bootstrap displays the navbar as as the usual dropdown menu system).
 
-You can easily delete the _hovernav_ segments of `js/bst-plus.js` and `css/bst-plus.css` if you don't want them. Removing _Hovernav_ will not affect the functionality of _Meganav_.
+You can easily delete the _hovernav_ segments of `js/bst-plus.js` and `css/bst-plus.css` if you don't want them. Removing _Hovernav_ will not affect the functionality of _Meganav_ (except that the parent links in the navbar will no longer be followable; see below).
 
 ###_Followable_ parent links
 

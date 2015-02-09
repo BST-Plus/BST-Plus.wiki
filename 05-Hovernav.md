@@ -6,7 +6,7 @@ You can easily delete the _hovernav_ segments of `js/bst-plus.js` and `css/bst-p
 
 ###_Followable_ parent links
 
-As you probably know, Bootstrap disables the its navbar parent links (because they want you to click on the parent link and have the dropdown menu (child links) appear instead of the parent links being followed.
+As you probably know, Bootstrap disables the its navbar parent links – because they want you to click on the parent link and have the dropdown menu (child links) appear instead of the parent links being followed.
 
 But in _Hovernav_ you don't have to click the parent links to make the dropdown menu appear. Therefore with this little code in `js/bst-plus.js` the navbar parent links are followable again:
 

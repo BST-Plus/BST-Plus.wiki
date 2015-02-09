@@ -17,4 +17,6 @@ $('.hovernav a').click(function () {
 });
 ```
 
-**Note:** If you are using _Meganav_ too, this means that the 'column head child links' (i.e. the bold links) in the megamenu are also followable.
+**Note:** this only happens on screen sizes >= 768px when the navbar is not collapsed. For phones, the parent links are not followable.
+
+**Note:** if you are using _Meganav_ too, this means that the 'column head child links' (i.e. the bold links) in the megamenu are also followable.

@@ -61,3 +61,6 @@ The projects will go forward sharing the same base (= BST).
 
 #### Ver 3.2 (5 Feb 2015)
 * Updated to Bootstrap 3.3.2 and jQuery 1.11.2
+
+#### ver.3.3 (9 Feb 2015)
+* Added a little code to the **Hovernav** JS (jQuery script) enabling parent link in the Bootstrap navbar to be **clickable**. (This also makes clickable the 'column head child links' (i.e. the bold links) in **Meganav**.)

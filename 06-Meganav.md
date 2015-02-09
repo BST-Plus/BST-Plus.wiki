@@ -7,4 +7,14 @@ Meganav is **responsive**. Explanation:
 * In the megamenu: child links are displayed horizontally in bold, as heads of columns containing their respective grandchild links.
 * If the megamenu content is too wide for a grid width (e.g. in medium screen sizes), then the content will scroll horizontally.
 
-You can easily delete the _meganav_ segments of `js/bst-plus.js` and `css/bst-plus.css` if you don't want them. Removing _meganav_ will not affect the functionality of _hovernav_.
+You can easily delete the _meganav_ segments of `js/bst-plus.js` and `css/bst-plus.css` if you don't want them. Removing _Meganav_ will not affect the functionality of _Hovernav_.
+
+###_Hovernav_ makes the _Meganav_ parent links followable
+
+As you probably know, Bootstrap disables the its navbar parent links – because they want you to click on the parent link and have the dropdown menu (child links) appear instead of the parent links being followed.
+
+But _Hovernav_ has some JS (jQuery script) in `js/bst-plus.js` that makes the navbar parent links followable again.
+
+If you are using both _Hovernav_ and _Meganav_, this will also make the 'column head child links' (i.e. the bold links) in the megamenu to be followable. 
+
+**Note:** this only happens on screen sizes >= 768px when the navbar is not collapsed. For phones, the parent links (and bold child links) are not followable.

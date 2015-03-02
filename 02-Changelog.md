@@ -42,6 +42,8 @@ The projects will go forward sharing the same base (= BST).
 #### Ver 2.1 (17 Dec 2014)
 * Improved navbar by adding in another menu position (so now left and right).
 
+-----
+
 ##Project is split into two
 
 #### Ver 1.9

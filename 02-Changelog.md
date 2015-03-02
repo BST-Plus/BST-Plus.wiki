@@ -64,3 +64,6 @@ The projects will go forward sharing the same base (= BST).
 
 #### ver.3.3 (9 Feb 2015)
 * Added a little code to the **Hovernav** JS (jQuery script) enabling parent link in the Bootstrap navbar to be **clickable**. (This also makes clickable the 'column head child links' (i.e. the bold links) in **Meganav**.)
+
+#### ver.3.4 (2 Mar 2015)
+* Reconfigured the `bst_plus_woomenucart()` function woocommerce_setup.php to insert the Cart items and subtotal cost into _Navbar Upper Right_.

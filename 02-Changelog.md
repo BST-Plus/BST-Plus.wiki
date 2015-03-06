@@ -1,6 +1,10 @@
 ## BST (parent of BST-Plus)
 -----
 
+#### ver.3.4.1 (6 Mar 2015)
+* Changed the enqueue to insert modernizr.js into the header (instead of into the footer, as before 3.4.1).
+* Removed respond.js (i.e. no longer supporting IE 6-8).
+
 #### ver.3.4 (2 Mar 2015)
 * Reconfigured the `bst_plus_woomenucart()` function in **woocommerce_setup.php** to insert the Cart items and subtotal cost into navbar-upper-right.
 

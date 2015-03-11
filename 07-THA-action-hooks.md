@@ -11,7 +11,7 @@ Theme Action Hooks ([Theme Hook Alliance](https://github.com/zamoose/themehookal
 
 -----
 
-### Not essential: THA Hooks Interface (WordPress Plugin)
+### The THA Hooks Interface (WordPress Plugin)
 
 * [https://wordpress.org/plugins/tha-hooks-interface/](https://wordpress.org/plugins/tha-hooks-interface/)
 * Or here: [https://github.com/ThematoSoup/THA-Hooks-Interface](https://github.com/ThematoSoup/THA-Hooks-Interface)

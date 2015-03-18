@@ -3,6 +3,7 @@
 
 #### ver.3.5 (18 Mar 2015)
 * Switched to using [Edward McIntire's **wp_bootstrap_navwalker**](https://github.com/twittem/wp-bootstrap-navwalker) extension in `functions/navbar.php` – because some users were seeing an error message while debugging.
+* Added a script to *Hovernav* (in `js/bst-plus.js`) that removes dropdowns "data-toggle" for screens >= 768, and restores it for small screens after resize. This is necessary for some users, if they have a highly complicated _mega-menu_. This script rectifies this problem: when a visitor clicked on a parent link, the grand-child links were disappearing from the open mega-menu.
 
 #### ver.3.4.1 (6 Mar 2015)
 * Changed the enqueue to insert modernizr.js into the header (instead of into the footer, as before 3.4.1).

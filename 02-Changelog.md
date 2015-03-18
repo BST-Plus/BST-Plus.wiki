@@ -2,7 +2,7 @@
 -----
 
 #### ver.3.5 (18 Mar 2015)
-* Switched to using [Edward McIntire's **wp_bootstrap_navwalker**](https://github.com/twittem/wp-bootstrap-navwalker) extension in `functions/navbar.php`.
+* Switched to using [Edward McIntire's **wp_bootstrap_navwalker**](https://github.com/twittem/wp-bootstrap-navwalker) extension in `functions/navbar.php` – because some users were seeing an error message while debugging.
 
 #### ver.3.4.1 (6 Mar 2015)
 * Changed the enqueue to insert modernizr.js into the header (instead of into the footer, as before 3.4.1).

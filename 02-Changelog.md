@@ -1,6 +1,9 @@
 ## BST (parent of BST-Plus)
 -----
 
+#### ver.3.5.1 (23 Mar 2015)
+* Fixed error in both `includes/loops/content.php` (line 22) and `includes/loops/content-single.php` (line 16). (Was `class="text-muted" class="author"`. Is now `class="text-muted author"`.)
+
 #### ver.3.5 (18 Mar 2015)
 * Switched to using [Edward McIntire's **wp_bootstrap_navwalker**](https://github.com/twittem/wp-bootstrap-navwalker) extension in `functions/navbar.php` – because some users were seeing an error message while debugging.
 * Added a script to *Hovernav* (in `js/bst-plus.js`) that removes dropdowns "data-toggle" for screens >= 768, and restores it for small screens after resize. This is necessary for some users, if they have a highly complicated _mega-menu_. This script rectifies this problem: when a visitor clicked on a parent link, the grand-child links were disappearing from the open mega-menu.

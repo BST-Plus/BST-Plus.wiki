@@ -1,6 +1,10 @@
 ## BST (parent of BST-Plus)
 -----
 
+#### ver.3.6 (13 May 2015)
+* Update: Bootstrap 3.3.4, jQuery 1.11.3, Modernizr 2.8.3.
+* Added `class="no-js"` to the `html` tag of `includes/header.php` - for Modernizr.
+
 #### ver.3.5.1 (23 Mar 2015)
 * Fixed error in both `includes/loops/content.php` (line 22) and `includes/loops/content-single.php` (line 16). (Was `class="text-muted" class="author"`. Is now `class="text-muted author"`.)
 

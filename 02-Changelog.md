@@ -2,7 +2,7 @@
 -----
 
 #### ver.3.6.1 (21 May 2015)
-* Removed the filter to remove the comment author website link (which I had coped from http://www.wpsquare.com/remove-comment-author-website-link-wordpress/). I removed it because it was throwing these debug notices on every comment added by the administrator while logged in as administrator:
+* Removed the filter to remove the comment author website link (which I had coped from http://www.wpsquare.com/remove-comment-author-website-link-wordpress/). I removed it because it was throwing these debug notices on every comment added by the administrator while logged in as administrator (i.e. comments that would not have a $comment_ID):
 
 ```
 Notice: Trying to get property of non-object in .../wp-includes/comment-template.php on line 26

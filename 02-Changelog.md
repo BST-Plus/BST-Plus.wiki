@@ -1,6 +1,15 @@
 ## BST (parent of BST-Plus)
 -----
 
+#### ver.3.6.1 (21 May 2015)
+* Removed the filter to remove the comment author website link (which I had coped from http://www.wpsquare.com/remove-comment-author-website-link-wordpress/). I removed it because it was throwing these debug notices on every comment added by the administrator while logged in as administrator:
+
+```
+Notice: Trying to get property of non-object in /Applications/AMPPS/www/wp/wp-includes/comment-template.php on line 26
+
+Notice: Trying to get property of non-object in /Applications/AMPPS/www/wp/wp-includes/comment-template.php on line 285
+```
+
 #### ver.3.6 (13 May 2015)
 * Update: Bootstrap 3.3.4, jQuery 1.11.3, Modernizr 2.8.3.
 * Added `class="no-js"` to the `html` tag of `includes/header.php` - for Modernizr.

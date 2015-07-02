@@ -18,3 +18,16 @@ But _Hovernav_ has some JS (jQuery script) in `js/bst-plus.js` that makes the na
 If you are using both _Hovernav_ and _Meganav_, this will also make the 'column head child links' (i.e. the bold links) in the megamenu to be followable. 
 
 **Note:** this only happens on screen sizes >= 768px when the navbar is not collapsed. For phones, the parent links (and bold child links) are not followable.
+
+To set up a mega-menu in WordPress, simply use the menu builder in the normal way, dragging menu items to the right until you have sub-sub-menus, e.g.
+
+```
+Parent link 1
+Parent link 2
+	Child link 2.1
+		Grandchild link 2.1.1
+		Grandchild link 2.1.2
+		Grandchild link 2.1.3
+	Child link 2.2
+Parent link 3
+```

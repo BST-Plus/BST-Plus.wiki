@@ -1,6 +1,9 @@
 ## BST (parent of BST-Plus)
 -----
 
+#### ver.3.6.2. (2 Jul 2015)
+* Fixed meganav after a previous change broke it (i.e. allowed the Walker to show 3 levels in the navbar menus). Also improved the CSS for meganav.
+
 #### ver.3.6.1 (21 May 2015)
 * Removed the filter to remove the comment author website link (which I had coped from http://www.wpsquare.com/remove-comment-author-website-link-wordpress/). I removed it because it was throwing these debug notices on every comment added by the administrator while logged in as administrator (i.e. comments that would not have a $comment_ID):
 
